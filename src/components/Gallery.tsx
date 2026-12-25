@@ -56,7 +56,8 @@ export const Gallery: React.FC<GalleryProps> = ({ onOpenQuote }) => {
                 <img
                   src={item.imageSrc}
                   alt={item.title}
-                  className="w-full h-full object-cover object-center group-hover:scale-103 transition-transform duration-300"
+                  className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-300"
+                  style={{ objectPosition: item.objectPosition || 'center' }}
                   referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-slate-950/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">

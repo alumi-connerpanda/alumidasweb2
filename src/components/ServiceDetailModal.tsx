@@ -47,7 +47,8 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
             <img
               src={service.imageSrc}
               alt={service.title}
-              className="w-full h-full object-cover object-center"
+              className="w-full h-full object-cover"
+              style={{ objectPosition: service.objectPosition || 'center' }}
               referrerPolicy="no-referrer"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#0B1340] via-[#0B1340]/40 to-transparent" />

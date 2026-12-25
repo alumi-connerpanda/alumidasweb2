@@ -95,7 +95,7 @@ export const FinishDetailModal: React.FC<FinishDetailModalProps> = ({
           <div className="p-3 bg-amber-50/60 border border-amber-200/70 rounded-lg flex items-start gap-2.5 text-xs text-amber-900">
             <Sparkles className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
             <span>
-              Real physical powder-coated and anodized finish samples are available for tactile inspection at our Homagama workshop or during on-site consultations.
+              Real physical powder-coated, anodized, wood-finish, and RAL colour swatch samples are available for inspection at our Homagama workshop or during on-site consultations.
             </span>
           </div>
         </div>

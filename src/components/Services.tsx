@@ -41,7 +41,8 @@ export const Services: React.FC<ServicesProps> = ({ onOpenQuote }) => {
                 <img
                   src={service.imageSrc}
                   alt={service.title}
-                  className="w-full h-full object-cover object-center group-hover:scale-104 transition-transform duration-300"
+                  className="w-full h-full object-cover group-hover:scale-104 transition-transform duration-300"
+                  style={{ objectPosition: service.objectPosition || 'center' }}
                   referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0B1340]/80 via-transparent to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />

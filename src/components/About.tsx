@@ -11,9 +11,9 @@ export const About: React.FC = () => {
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-xl overflow-hidden border border-slate-200 shadow-sm bg-white">
               <img
-                src="/src/assets/images/hero_architectural_aluminium_1791129172749.jpg"
-                alt="ALU MIDAS fabrication works"
-                className="w-full aspect-[4/3] object-cover"
+                src="/assets/aistudio/Workshop_a403fd2a.JPG"
+                alt="Inside the ALU MIDAS fabrication workshop featuring assembled aluminium louver panels and window frames"
+                className="w-full aspect-[4/3] object-cover object-center"
                 referrerPolicy="no-referrer"
               />
               <div className="p-6 bg-white border-t border-slate-100">

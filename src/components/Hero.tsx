@@ -12,8 +12,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenQuote }) => {
       {/* High-Fidelity Architectural Visual Backdrop with Contrast Scrim */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/hero_architectural_aluminium_1791129172749.jpg"
-          alt="ALU MIDAS architectural aluminium and glass facade"
+          src="/assets/aistudio/Hero_background_Banner_90f60512.png"
+          alt="Two-storey building featuring a large-scale black aluminium windows and glass installation"
           className="w-full h-full object-cover object-center scale-105 transform motion-safe:transition-transform motion-safe:duration-1000"
           referrerPolicy="no-referrer"
         />
